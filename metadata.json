@@ -1,0 +1,5 @@
+{
+  "name": "React Calculator",
+  "description": "A sleek, modern, and functional basic calculator built with React and Tailwind CSS. It supports standard arithmetic operations, percentage, and sign toggling.",
+  "requestFramePermissions": []
+}
